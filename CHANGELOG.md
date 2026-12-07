@@ -19,3 +19,8 @@
 
 - [#11](https://github.com/ntechmedia/exlibris-primo/pull/11) Hotfix/nil delivery failure
   - Resolved issues caused by records with missing metadata
+
+### 2.3.6 (2026-12-08)
+
+- [#12](https://github.com/ntechmedia/exlibris-primo/pull/12) Feature/discovery pagination page navigation integrations
+  - Apply rest API terms for search offset
